@@ -1,0 +1,4 @@
+profile: kafka
+resourceName: verification-broker
+storage:
+  size: 5Gi
